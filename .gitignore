@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+dist/
+build/
+*.log
+.chroma/
+qdrant_storage/
+evals/results/
+.DS_Store
+.pytest_cache/
+*.egg-info/
